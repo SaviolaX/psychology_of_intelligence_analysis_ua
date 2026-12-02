@@ -7,6 +7,9 @@
 # Keep the public project description.
 !/README.md
 
+# Keep continuation instructions available to future agents.
+!/AGENTS.md
+
 # Track only finished EPUB files placed in the repository root.
 !/*.epub
 
