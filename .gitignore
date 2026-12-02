@@ -7,6 +7,16 @@
 # Keep the public project description.
 !/README.md
 
+# Keep project instructions, state, terminology, and reproducible tooling.
+!/AGENTS.md
+!/progress.md
+!/glossary.md
+!/cleanup_log.md
+!/tools/
+!/tools/**
+/tools/__pycache__/
+*.pyc
+
 # Track only finished EPUB files placed in the repository root.
 !/*.epub
 
