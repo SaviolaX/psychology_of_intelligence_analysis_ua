@@ -4,5 +4,8 @@
 # Keep this configuration file.
 !/.gitignore
 
+# Keep the public project description.
+!/README.md
+
 # Track only finished EPUB files placed in the repository root.
 !/*.epub
