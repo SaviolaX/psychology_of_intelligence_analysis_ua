@@ -11,9 +11,9 @@ Intelligence, 1999).
 
 | Розділ | Назва | Файл |
 |---:|---|---|
-| 3 | Memory: How Do We Remember What We Know? | `chapter03_uk.epub` |
-| 4 | Strategies for Analytical Judgment | `chapter04_uk.epub` |
-| 5 | Do You Really Need More Information? | `chapter05_uk.epub` |
+| 3 | Memory: How Do We Remember What We Know? | [`epub_uk/chapter03_uk.epub`](epub_uk/chapter03_uk.epub) |
+| 4 | Strategies for Analytical Judgment | [`epub_uk/chapter04_uk.epub`](epub_uk/chapter04_uk.epub) |
+| 5 | Do You Really Need More Information? | [`epub_uk/chapter05_uk.epub`](epub_uk/chapter05_uk.epub) |
 
 Наступні розділи додаватимуться після завершення перекладу та перевірки.
 
@@ -21,6 +21,8 @@ Intelligence, 1999).
 
 Українські Markdown-версії розділів 3–5 та пов'язані ілюстрації розміщено
 в папці [`markdown_uk/`](markdown_uk/).
+
+Готові українські EPUB розміщено в папці [`epub_uk/`](epub_uk/).
 
 ## Використання
 

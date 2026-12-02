@@ -144,44 +144,48 @@ If a check fails, fix it and record what changed in `progress.md`.
 
 ```
 /AGENTS.md
-/source/Pyschology-of-Intelligence-Analysis.docx   (read-only)
+/Pyschology-of-Intelligence-Analysis.pdf           (local, read-only)
 /en/front.md, ch01.md … ch14.md
 /uk/front.md, ch01.md … ch14.md
 /media/                  extracted figures
 /markdown_uk/            tracked Ukrainian Markdown copies and their figures
+/epub_uk/                tracked finished Ukrainian EPUB files
 /glossary.md             authoritative term list (extends section 6)
 /cleanup_log.md          hyphen joins and typo fixes needing review
 /progress.md             status per chapter (cleaned / translated / verified)
-/book_en.epub, /book_uk.epub
+/book_en.epub, /book_uk.epub (future assembled books)
 ```
 
 ## 9. Current status
 
 - **Chapter 3 (Memory) is complete.** Its finished Ukrainian EPUB is
-  `chapter03_uk.epub`. The accepted Ukrainian text has been recovered from the
-  EPUB without retranslating it and is tracked as `markdown_uk/ch03.md`. Use it
-  as a style and terminology reference. The canonical `en/ch03.md` and
-  `uk/ch03.md` paths are still absent.
+  `epub_uk/chapter03_uk.epub`. The accepted Ukrainian text has been recovered
+  from the EPUB without retranslating it and is tracked as
+  `markdown_uk/ch03.md`. Use it as a style and terminology reference. The
+  canonical `en/ch03.md` and `uk/ch03.md` paths are still absent.
 - **Chapter 4 (Strategies for Analytical Judgment) is complete.** Its finished
-  Ukrainian EPUB is `chapter04_uk.epub`. The user accepted its natural UK/EN
-  word-count ratio of 0.810 after review found no omitted passage. The accepted
-  Ukrainian text and Figure 4 have been recovered without retranslating and
-  are tracked as `markdown_uk/ch04.md` and
+  Ukrainian EPUB is `epub_uk/chapter04_uk.epub`. The user accepted its natural
+  UK/EN word-count ratio of 0.810 after review found no omitted passage. The
+  accepted Ukrainian text and Figure 4 have been recovered without
+  retranslating and are tracked as `markdown_uk/ch04.md` and
   `markdown_uk/media/figure04.gif`. The canonical `en/ch04.md` and
   `uk/ch04.md` paths are still absent.
 - **Chapter 5 (Do You Really Need More Information?) is complete and
-  verified.** Its finished Ukrainian EPUB is `chapter05_uk.epub`; the tracked
-  Ukrainian Markdown and Figure 5 are `markdown_uk/ch05.md` and
-  `markdown_uk/media/figure05.png`. Its reviewed UK/EN word-count ratio is
-  0.801 and character-count ratio is 0.905; aligned review found no omitted
-  passage. The local working tree may also contain ignored canonical files
-  `en/ch05.md` and `uk/ch05.md`.
+  verified.** Its finished Ukrainian EPUB is
+  `epub_uk/chapter05_uk.epub`; the tracked Ukrainian Markdown and Figure 5 are
+  `markdown_uk/ch05.md` and `markdown_uk/media/figure05.png`. Its reviewed
+  UK/EN word-count ratio is 0.801 and character-count ratio is 0.905; aligned
+  review found no omitted passage. The local working tree may also contain
+  ignored canonical files `en/ch05.md` and `uk/ch05.md`.
 - Recovered Markdown for Chapters 3–5 and its media live in `markdown_uk/`.
-  Recovery and verification tools are tracked in `tools/`.
+  Recovery and verification tools live locally in ignored `tools/`.
 - The available source is currently
   `Pyschology-of-Intelligence-Analysis.pdf` in the repository root, not the
   DOCX described above. The user approved continuing from the PDF. The PDF is
-  ignored by Git, so a fresh clone may need it supplied again.
+  ignored by Git. On a fresh machine download the official source from
+  `https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf`.
+  Expected SHA-256:
+  `bc703f2140e39e14e277c1277a84055a2529161f90db6633136f5457b6c60849`.
 - The user has read chapters 1–2 in English.
 - **Work is paused. Do not start cleaning or translating another chapter until
   the user explicitly asks to continue.** When instructed, continue in book
@@ -190,6 +194,11 @@ If a check fails, fix it and record what changed in `progress.md`.
 ## 10. Working rules
 
 - Prefer scripts over manual edits for anything repeated; keep the scripts (`tools/`) so the cleanup is reproducible.
+- Git publishing policy: track only `.gitignore`, `README.md`, `AGENTS.md`,
+  finished EPUB files under `epub_uk/`, Ukrainian Markdown under
+  `markdown_uk/`, and media under `markdown_uk/media/`. Keep source files,
+  canonical working Markdown, logs, progress files, glossaries, scripts,
+  caches, and temporary build artifacts local and ignored.
 - Every chapter requires both `en/chNN.md` and `uk/chNN.md`. A finished EPUB
   does not replace these source files, and no chapter may be marked fully
   complete while either Markdown file is missing.

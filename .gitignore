@@ -10,8 +10,9 @@
 # Keep continuation instructions available to future agents.
 !/AGENTS.md
 
-# Track only finished EPUB files placed in the repository root.
-!/*.epub
+# Track finished Ukrainian EPUB files in their dedicated folder.
+!/epub_uk/
+!/epub_uk/*.epub
 
 # Track recovered Ukrainian Markdown sources and their figures.
 !/markdown_uk/
