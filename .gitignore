@@ -1,0 +1,8 @@
+# Ignore everything by default.
+*
+
+# Keep this configuration file.
+!/.gitignore
+
+# Track only finished EPUB files placed in the repository root.
+!/*.epub
