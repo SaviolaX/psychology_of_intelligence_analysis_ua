@@ -9,3 +9,7 @@
 
 # Track only finished EPUB files placed in the repository root.
 !/*.epub
+
+# Track recovered Ukrainian Markdown sources and their figures.
+!/markdown_uk/
+!/markdown_uk/**
