@@ -14,12 +14,13 @@ Intelligence, 1999).
 | 3 | Memory: How Do We Remember What We Know? | [`epub_uk/chapter03_uk.epub`](epub_uk/chapter03_uk.epub) |
 | 4 | Strategies for Analytical Judgment | [`epub_uk/chapter04_uk.epub`](epub_uk/chapter04_uk.epub) |
 | 5 | Do You Really Need More Information? | [`epub_uk/chapter05_uk.epub`](epub_uk/chapter05_uk.epub) |
+| 6 | Keeping an Open Mind | [`epub_uk/chapter06_uk.epub`](epub_uk/chapter06_uk.epub) |
 
 Наступні розділи додаватимуться після завершення перекладу та перевірки.
 
 ## Markdown-джерела
 
-Українські Markdown-версії розділів 3–5 та пов'язані ілюстрації розміщено
+Українські Markdown-версії розділів 3–6 та пов'язані ілюстрації розміщено
 в папці [`markdown_uk/`](markdown_uk/).
 
 Готові українські EPUB розміщено в папці [`epub_uk/`](epub_uk/).
