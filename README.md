@@ -13,6 +13,7 @@ Intelligence, 1999).
 |---:|---|---|
 | 3 | Memory: How Do We Remember What We Know? | `chapter03_uk.epub` |
 | 4 | Strategies for Analytical Judgment | `chapter04_uk.epub` |
+| 5 | Do You Really Need More Information? | `chapter05_uk.epub` |
 
 Наступні розділи додаватимуться після завершення перекладу та перевірки.
 
