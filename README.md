@@ -15,15 +15,19 @@ Intelligence, 1999).
 | 4 | Strategies for Analytical Judgment | [`epub_uk/chapter04_uk.epub`](epub_uk/chapter04_uk.epub) |
 | 5 | Do You Really Need More Information? | [`epub_uk/chapter05_uk.epub`](epub_uk/chapter05_uk.epub) |
 | 6 | Keeping an Open Mind | [`epub_uk/chapter06_uk.epub`](epub_uk/chapter06_uk.epub) |
+| 7 | Structuring Analytical Problems | [`epub_uk/chapter07_uk.epub`](epub_uk/chapter07_uk.epub) |
 
 Наступні розділи додаватимуться після завершення перекладу та перевірки.
 
 ## Markdown-джерела
 
-Українські Markdown-версії розділів 3–6 та пов'язані ілюстрації розміщено
+Українські Markdown-версії розділів 3–7 та пов'язані ілюстрації розміщено
 в папці [`markdown_uk/`](markdown_uk/).
 
 Готові українські EPUB розміщено в папці [`epub_uk/`](epub_uk/).
+
+Для розділу 7 рисунок 10 вбудовано як JPEG, а рисунки 11–14 відтворено
+доступними текстовими таблицями.
 
 ## Використання
 
