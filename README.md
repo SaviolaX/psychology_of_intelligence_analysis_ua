@@ -17,12 +17,14 @@ Intelligence, 1999).
 | 6 | Keeping an Open Mind | [`epub_uk/chapter06_uk.epub`](epub_uk/chapter06_uk.epub) |
 | 7 | Structuring Analytical Problems | [`epub_uk/chapter07_uk.epub`](epub_uk/chapter07_uk.epub) |
 | 8 | Analysis of Competing Hypotheses | [`epub_uk/chapter08_uk.epub`](epub_uk/chapter08_uk.epub) |
+| 9 | What Are Cognitive Biases? | [`epub_uk/chapter09_uk.epub`](epub_uk/chapter09_uk.epub) |
+| 10 | Biases in Evaluation of Evidence | [`epub_uk/chapter10_uk.epub`](epub_uk/chapter10_uk.epub) |
 
 Наступні розділи додаватимуться після завершення перекладу та перевірки.
 
 ## Markdown-джерела
 
-Українські Markdown-версії розділів 3–8 та пов'язані ілюстрації розміщено
+Українські Markdown-версії розділів 3–10 та пов'язані ілюстрації розміщено
 в папці [`markdown_uk/`](markdown_uk/).
 
 Готові українські EPUB розміщено в папці [`epub_uk/`](epub_uk/).
