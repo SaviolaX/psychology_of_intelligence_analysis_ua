@@ -193,6 +193,12 @@ If a check fails, fix it and record what changed in `progress.md`.
 
 ## 10. Working rules
 
+- **Before starting or resuming any project work, check completed translations**
+  in `en/`, `uk/`, `markdown_uk/`, and `epub_uk/`, and read `progress.md`.
+  Verify the corresponding files and their actual completion status rather
+  than relying only on the status summary in this file, which may be stale.
+  Continue from the first unfinished chapter unless the user chooses another;
+  never retranslate or overwrite an existing accepted translation.
 - Prefer scripts over manual edits for anything repeated; keep the scripts (`tools/`) so the cleanup is reproducible.
 - Git publishing policy: track only `.gitignore`, `README.md`, `AGENTS.md`,
   finished EPUB files under `epub_uk/`, Ukrainian Markdown under
