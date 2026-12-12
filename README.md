@@ -9,27 +9,33 @@ Intelligence, 1999).
 
 ## Готові розділи
 
-| Розділ | Назва | Файл |
-|---:|---|---|
-| 3 | Memory: How Do We Remember What We Know? | [`epub_uk/chapter03_uk.epub`](epub_uk/chapter03_uk.epub) |
-| 4 | Strategies for Analytical Judgment | [`epub_uk/chapter04_uk.epub`](epub_uk/chapter04_uk.epub) |
-| 5 | Do You Really Need More Information? | [`epub_uk/chapter05_uk.epub`](epub_uk/chapter05_uk.epub) |
-| 6 | Keeping an Open Mind | [`epub_uk/chapter06_uk.epub`](epub_uk/chapter06_uk.epub) |
-| 7 | Structuring Analytical Problems | [`epub_uk/chapter07_uk.epub`](epub_uk/chapter07_uk.epub) |
-| 8 | Analysis of Competing Hypotheses | [`epub_uk/chapter08_uk.epub`](epub_uk/chapter08_uk.epub) |
-| 9 | What Are Cognitive Biases? | [`epub_uk/chapter09_uk.epub`](epub_uk/chapter09_uk.epub) |
-| 10 | Biases in Evaluation of Evidence | [`epub_uk/chapter10_uk.epub`](epub_uk/chapter10_uk.epub) |
-| 11 | Biases in Perception of Cause and Effect | [`epub_uk/chapter11_uk.epub`](epub_uk/chapter11_uk.epub) |
-| 12 | Biases in Estimating Probabilities | [`epub_uk/chapter12_uk.epub`](epub_uk/chapter12_uk.epub) |
+| Розділ | Назва | Markdown | EPUB |
+|---:|---|---|---|
+| 3 | Memory: How Do We Remember What We Know? | [Текст](markdown_uk/ch03.md) | [Завантажити](epub_uk/chapter03_uk.epub) |
+| 4 | Strategies for Analytical Judgment | [Текст](markdown_uk/ch04.md) | [Завантажити](epub_uk/chapter04_uk.epub) |
+| 5 | Do You Really Need More Information? | [Текст](markdown_uk/ch05.md) | [Завантажити](epub_uk/chapter05_uk.epub) |
+| 6 | Keeping an Open Mind | [Текст](markdown_uk/ch06.md) | [Завантажити](epub_uk/chapter06_uk.epub) |
+| 7 | Structuring Analytical Problems | [Текст](markdown_uk/ch07.md) | [Завантажити](epub_uk/chapter07_uk.epub) |
+| 8 | Analysis of Competing Hypotheses | [Текст](markdown_uk/ch08.md) | [Завантажити](epub_uk/chapter08_uk.epub) |
+| 9 | What Are Cognitive Biases? | [Текст](markdown_uk/ch09.md) | [Завантажити](epub_uk/chapter09_uk.epub) |
+| 10 | Biases in Evaluation of Evidence | [Текст](markdown_uk/ch10.md) | [Завантажити](epub_uk/chapter10_uk.epub) |
+| 11 | Biases in Perception of Cause and Effect | [Текст](markdown_uk/ch11.md) | [Завантажити](epub_uk/chapter11_uk.epub) |
+| 12 | Biases in Estimating Probabilities | [Текст](markdown_uk/ch12.md) | [Завантажити](epub_uk/chapter12_uk.epub) |
+| 13 | Hindsight Biases in Evaluation of Intelligence Reporting | [Текст](markdown_uk/ch13.md) | [Завантажити](epub_uk/chapter13_uk.epub) |
 
-Наступні розділи додаватимуться після завершення перекладу та перевірки.
+Розділ 14 ще не перекладено. До розділів 1–2 планується повернутися після
+розділу 14. Збірний EPUB усієї книги поки не готовий. Для деяких уже
+перекладених розділів залишилися застереження щодо редакторської перевірки;
+наявність EPUB не означає, що всі такі перевірки завершено.
 
 ## Markdown-джерела
 
-Українські Markdown-версії розділів 3–12 та пов'язані ілюстрації розміщено
+Українські Markdown-версії розділів 3–13 та пов'язані ілюстрації розміщено
 в папці [`markdown_uk/`](markdown_uk/).
 
 Готові українські EPUB розміщено в папці [`epub_uk/`](epub_uk/).
+Для кожного розділу відповідний вихідний текст названо
+`markdown_uk/chNN.md` (наприклад, [текст розділу 13](markdown_uk/ch13.md)).
 
 Для розділу 7 рисунок 10 вбудовано як JPEG, а рисунки 11–14 відтворено
 доступними текстовими таблицями.
@@ -39,6 +45,10 @@ Intelligence, 1999).
 Для розділу 11 рисунки 16–17 відтворено доступними Markdown-таблицями.
 
 Рисунок 18 до розділу 12 збережено як зображення з описовим альтернативним текстом.
+
+Рисунок 19 до розділу 13 звірено з історичним виданням і додано до
+Markdown та EPUB. Посилання на «рисунок 18» у тексті PDF виправлено
+відповідно до номера на самому рисунку.
 
 ## Використання
 

@@ -199,6 +199,11 @@ If a check fails, fix it and record what changed in `progress.md`.
   than relying only on the status summary in this file, which may be stale.
   Continue from the first unfinished chapter unless the user chooses another;
   never retranslate or overwrite an existing accepted translation.
+- **After finishing each chapter translation, update both `README.md` and
+  `markdown_uk/README.md` before committing or publishing.** Add the new
+  chapter and links to its tracked Markdown and finished EPUB where available;
+  accurately note outstanding verification or missing assets. Check the
+  listed files exist, and do not describe an unfinished EPUB as complete.
 - Prefer scripts over manual edits for anything repeated; keep the scripts (`tools/`) so the cleanup is reproducible.
 - Git publishing policy: track only `.gitignore`, `README.md`, `AGENTS.md`,
   finished EPUB files under `epub_uk/`, Ukrainian Markdown under
