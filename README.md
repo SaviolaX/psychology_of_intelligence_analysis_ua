@@ -25,6 +25,7 @@ Intelligence, 1999).
 | 12 | Biases in Estimating Probabilities | [Текст](markdown_uk/ch12.md) | [Завантажити](epub_uk/chapter12_uk.epub) |
 | 13 | Hindsight Biases in Evaluation of Intelligence Reporting | [Текст](markdown_uk/ch13.md) | [Завантажити](epub_uk/chapter13_uk.epub) |
 | 14 | Improving Intelligence Analysis | [Текст](markdown_uk/ch14.md) | [Завантажити](epub_uk/chapter14_uk.epub) |
+| — | Уся книга (розділи 1–14, без вступних матеріалів) | [Текст](markdown_uk/book_uk.md) | [Завантажити](epub_uk/book_uk.epub) |
 
 Розділ 14 перекладено; співвідношення кількості слів із джерелом (0,810)
 залишається позначеним для редакторської перевірки, попри звірку абзаців.
