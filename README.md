@@ -22,15 +22,18 @@ Intelligence, 1999).
 | 11 | Biases in Perception of Cause and Effect | [Текст](markdown_uk/ch11.md) | [Завантажити](epub_uk/chapter11_uk.epub) |
 | 12 | Biases in Estimating Probabilities | [Текст](markdown_uk/ch12.md) | [Завантажити](epub_uk/chapter12_uk.epub) |
 | 13 | Hindsight Biases in Evaluation of Intelligence Reporting | [Текст](markdown_uk/ch13.md) | [Завантажити](epub_uk/chapter13_uk.epub) |
+| 14 | Improving Intelligence Analysis | [Текст](markdown_uk/ch14.md) | [Завантажити](epub_uk/chapter14_uk.epub) |
 
-Розділ 14 ще не перекладено. До розділів 1–2 планується повернутися після
-розділу 14. Збірний EPUB усієї книги поки не готовий. Для деяких уже
+Розділ 14 перекладено; співвідношення кількості слів із джерелом (0,810)
+залишається позначеним для редакторської перевірки, попри звірку абзаців.
+Розділи 1–2 та вступні матеріали ще не перекладено. Збірний EPUB усієї
+книги поки не готовий. Для деяких уже
 перекладених розділів залишилися застереження щодо редакторської перевірки;
 наявність EPUB не означає, що всі такі перевірки завершено.
 
 ## Markdown-джерела
 
-Українські Markdown-версії розділів 3–13 та пов'язані ілюстрації розміщено
+Українські Markdown-версії розділів 3–14 та пов'язані ілюстрації розміщено
 в папці [`markdown_uk/`](markdown_uk/).
 
 Готові українські EPUB розміщено в папці [`epub_uk/`](epub_uk/).
